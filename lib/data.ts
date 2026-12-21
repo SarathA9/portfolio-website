@@ -53,7 +53,7 @@ export const experience: Experience[] = [
     role: "Freelance Software Developer",
     company: "Self-employed",
     location: "Remote",
-    period: "Present",
+    period: "Since my bachelor's, project-based",
     points: [
       "Build full-stack web applications for clients with React, Node.js and MySQL.",
       "Design scalable, secure architectures with a focus on performance and user experience.",
