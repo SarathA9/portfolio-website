@@ -1477,6 +1477,9 @@ html.lenis body {
 .pa-w2 { --period: -80px; }
 .pa-w3 { --period: -32px; }
 .pa-pulse { animation: pa-pulse 1.6s ease-in-out infinite; }
+.pa-cite-line { animation: pa-blink 2.4s ease-in-out infinite; }
+.pa-flowline { animation: pa-lane 1.2s linear infinite; }
+.pa-cite { transform-box: fill-box; transform-origin: center; animation: pa-pulse 2.4s ease-in-out infinite; }
 @keyframes pa-pulse { 50% { transform: scale(1.6); opacity: 0.55; } }
 
 .pa-lane { stroke-dasharray: 8 8; animation: pa-lane 0.9s linear infinite; }

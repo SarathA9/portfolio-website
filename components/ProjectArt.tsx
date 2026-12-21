@@ -91,6 +91,26 @@ export default function ProjectArt({ name }: { name: string }) {
         </g>
       )}
 
+      {n.includes("rag") && (
+        // a question pulls passages from a stack of documents; the cited one lights up
+        <g>
+          <rect x="56" y="26" width="58" height="72" rx="5" {...stroke} opacity="0.35" />
+          <rect x="66" y="20" width="58" height="72" rx="5" {...stroke} opacity="0.6" />
+          <g>
+            <rect x="76" y="14" width="58" height="72" rx="5" {...stroke} />
+            <path d="M86 30h38M86 40h30M86 60h38M86 70h24" {...stroke} opacity="0.4" />
+            <path className="pa-cite-line" d="M86 50h34" stroke="#e9edff" strokeWidth="2.4" strokeLinecap="round" />
+          </g>
+          <path className="pa-flowline" d="M138 50 C 160 50, 166 60, 180 60" {...stroke} strokeDasharray="4 5" />
+          <rect x="182" y="40" width="80" height="40" rx="10" {...stroke} />
+          <path d="M192 54h50M192 64h30" {...stroke} opacity="0.5" />
+          <g className="pa-cite">
+            <rect x="236" y="60" width="18" height="12" rx="3" fill="#8ea6ff" opacity="0.9" />
+            <text x="240.5" y="69" fontSize="8" fill="#0b0d12">1</text>
+          </g>
+        </g>
+      )}
+
       {n.includes("clinic") && (
         // a heartbeat traced across the monitor
         <g>

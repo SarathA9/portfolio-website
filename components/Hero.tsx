@@ -5,7 +5,7 @@ import HeroDesk from "./HeroDesk";
 const facts = [
   { label: "Studying", value: "M.Sc. Artificial Intelligence, OTH Amberg-Weiden" },
   { label: "Working", value: "Freelance full-stack developer" },
-  { label: "Focus", value: "LLM security, robotics, signal processing" },
+  { label: "Focus", value: "RAG, LLM evaluation, document AI" },
   { label: "Based in", value: "Nuremberg, Germany" },
 ];
 
@@ -33,12 +33,12 @@ export default function Hero() {
             </span>
           </h1>
           <p className="hero-role">
-            AI engineer focused on LLM security, and full-stack developer.
+            AI engineer for LLMs that answer from documents, and full-stack developer.
           </p>
           <p className="hero-sub">
-            My master’s projects range from defending RAG systems against backdoors to autonomous
-            robot navigation and indoor localisation. Alongside my studies, I build web apps for
-            clients with React, Node.js and SQL.
+            I build retrieval systems that cite their sources, defences against poisoned documents
+            and extraction pipelines with an audit trail. Try the AI assistant on this page: it
+            answers from my own reports. I also build web apps for clients with React, Node.js and SQL.
           </p>
           <div className="hero-actions">
             <a className="btn btn-primary" href={`mailto:${profile.email}`}>
