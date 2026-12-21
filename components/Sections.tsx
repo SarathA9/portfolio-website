@@ -298,6 +298,9 @@ export function Contact() {
           <a className="btn btn-ghost" href={profile.resume} target="_blank" rel="noopener">
             Download CV
           </a>
+          <a className="btn btn-ghost" href={profile.resumeDe} target="_blank" rel="noopener" lang="de">
+            Lebenslauf (Deutsch)
+          </a>
           <a className="btn btn-ghost" href={profile.linkedin} target="_blank" rel="noopener">
             LinkedIn
           </a>

@@ -5,6 +5,7 @@ export const profile = {
   role: "M.Sc. Artificial Intelligence · Full-Stack Developer",
   // Rotating titles used by the hero typewriter (article a/an chosen automatically)
   roles: [
+    "RAG & LLM Engineer",
     "AI / ML Engineer",
     "Full-Stack Developer",
     "Computer Vision Engineer",
@@ -12,7 +13,7 @@ export const profile = {
   kicker: "M.Sc. Artificial Intelligence · OTH Amberg-Weiden",
   headline: "I build intelligent software.",
   tagline:
-    "From real-time web platforms to applied machine learning and robotics. I take problems end-to-end, from data and models to interfaces people actually enjoy using.",
+    "I build AI that answers from documents and shows its sources: retrieval, extraction and evaluation, end to end from data pipelines to web interfaces.",
   location: "Nuremberg, Germany",
   available: "Open to working-student & internship roles in AI / software",
   email: "adukkadukkamsarath@gmail.com",
@@ -21,17 +22,18 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/sarath-adukkadukkam",
   github: "https://github.com/SarathA9",
   gitlab: "https://gitlab.com/marshal.sebastine/alia-delivery/-/tree/main",
-  resume: "/Sarath_Adukkadukkam_Resume.pdf",
+  resume: "/Sarath_Adukkadukkam_CV_English.pdf",
+  resumeDe: "/Sarath_Adukkadukkam_Lebenslauf.pdf",
 };
 
 export const about = {
   intro: [
-    "I'm a master's student in Artificial Intelligence at OTH Amberg-Weiden, in the Industrie 4.0 Informatik programme. My focus is machine learning, NLP, LLM security, robotics and signal processing, and I like taking a problem all the way from data and models to a finished web interface.",
+    "I'm a master's student in Artificial Intelligence at OTH Amberg-Weiden, in the Industrie 4.0 Informatik programme. My focus is making LLMs answer reliably from documents: retrieval, detecting poisoned or misleading passages, rule-based extraction with an audit trail, and evaluation against hand-checked ground truth. I like taking a problem all the way from data and models to a finished web interface.",
     "My study projects range from defending RAG systems against backdoors and rule-based extraction of maths from scientific papers to autonomous robot navigation and indoor localisation. Alongside my studies I work as a freelance full-stack developer, building web applications for clients with React, Node.js and MySQL.",
   ],
   focus: [
-    "LLM security and RAG",
-    "NLP and information extraction",
+    "RAG and LLM evaluation",
+    "Extraction from technical documents",
     "Machine learning and computer vision",
     "Robotics and sensor fusion",
     "Full-stack web development",
@@ -214,6 +216,15 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "Portfolio RAG Assistant",
+    kind: "Ask my AI, on this site",
+    blurb:
+      "Answers questions about my work from my CV and reports: BM25 retrieval, streamed LLM answers with numbered citations, a poisoned-passage check from my RFC research, and a fallback when the model is down.",
+    tags: ["Next.js", "TypeScript", "BM25", "RAG", "Groq API"],
+    href: "https://github.com/SarathA9/portfolio-website",
+    linkLabel: "View the code",
+  },
+  {
     title: "NeuroTrack",
     kind: "AI neurofeedback platform",
     blurb:
@@ -263,12 +274,12 @@ export const projects: Project[] = [
 export type SkillGroup = { name: string; items: string[] };
 
 export const skills: SkillGroup[] = [
-  { name: "Languages", items: ["Python", "JavaScript", "Java", "C#", "C", "SQL", "R"] },
-  { name: "AI and ML", items: ["PyTorch", "TensorFlow", "TensorFlow.js", "scikit-learn", "XGBoost", "YOLOv8", "OpenCV"] },
   { name: "LLMs and security", items: ["LLaMA-3", "QLoRA", "Fine-tuning", "RAG", "FAISS", "Sentence-Transformers", "Backdoor and data-poisoning defense"] },
   { name: "NLP and retrieval", items: ["Rule-based information extraction", "BM25", "TF-IDF", "LaTeXML", "RAG evaluation"] },
+  { name: "Languages", items: ["Python", "TypeScript", "JavaScript", "Java", "C#", "C", "SQL", "R"] },
+  { name: "AI and ML", items: ["PyTorch", "TensorFlow", "TensorFlow.js", "scikit-learn", "XGBoost", "YOLOv8", "OpenCV"] },
   { name: "Robotics and signals", items: ["Webots", "Particle filters", "Occupancy grids", "A*", "Sensor fusion (IMU, lidar, BLE)", "SciPy"] },
-  { name: "Frontend", items: ["React", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap", "MUI", "Three.js"] },
+  { name: "Frontend", items: ["React", "Next.js", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap", "MUI", "Three.js"] },
   { name: "Backend", items: ["Node.js", "Express", "Flask", "ASP.NET", "Java Servlets", "MVC", "JWT", "Stripe"] },
   { name: "Databases", items: ["MySQL", "PostgreSQL", "MongoDB", "Firebase"] },
   { name: "Tools and cloud", items: ["Git", "GitHub", "Jupyter", "Postman", "Oracle Cloud", "MQTT"] },

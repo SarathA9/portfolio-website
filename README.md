@@ -32,7 +32,8 @@ skills, education and contact details. Edit that one file to update the site.
 
 The following live in `public/` and are linked from the site:
 
-- `Sarath_Adukkadukkam_Resume.pdf` — résumé (Resume button)
+- `Sarath_Adukkadukkam_CV_English.pdf` — English CV (Download CV buttons)
+- `Sarath_Adukkadukkam_Lebenslauf.pdf` — German CV (Lebenslauf button in Contact)
 - `ECG_Anaesthesia_Monitoring_Report.pdf` — research report
 - `ALIA_Delivery_MQTT_Report.pdf` — research report
 

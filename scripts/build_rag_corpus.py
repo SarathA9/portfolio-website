@@ -15,7 +15,8 @@ DOCS = [
     ("ML_Challenge_Report.pdf", "Machine Learning Challenge (report)"),
     ("ECG_Anaesthesia_Monitoring_Report.pdf", "ECG anaesthesia monitoring (report)"),
     ("ALIA_Delivery_MQTT_Report.pdf", "ALIA Delivery robots, MQTT and UI (report)"),
-    ("Sarath_Adukkadukkam_Resume.pdf", "CV (Lebenslauf, German)"),
+    ("Sarath_Adukkadukkam_CV_English.pdf", "CV (English)"),
+    ("Sarath_Adukkadukkam_Lebenslauf.pdf", "CV (Lebenslauf, German)"),
 ]
 WORDS, OVERLAP = 140, 35
 REDACT = [r"Matriculation Number:?\s*\d+", r"Matrikel\w*:?\s*\d+"]
