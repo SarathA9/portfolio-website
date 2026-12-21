@@ -298,7 +298,7 @@ export const education: Education[] = [
     degree: "M.Sc. Artificial Intelligence",
     school: "OTH Amberg-Weiden (Ostbayerische Technische Hochschule)",
     location: "Amberg, Germany",
-    period: "Since 2024",
+    period: "Since 03/2025",
     note: "Programme: Industrie 4.0 Informatik",
   },
   {
