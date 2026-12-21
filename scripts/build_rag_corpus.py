@@ -11,6 +11,7 @@ import json, re, subprocess, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = [
     ("RFC_RAG_Backdoor_Detection_Report.pdf", "RFC: Backdoor detection in RAG (report)"),
+    ("NLP_Equation_Text_Dataset_Report.pdf", "Linking equations and their text: NLP dataset (report)"),
     ("ML_Challenge_Report.pdf", "Machine Learning Challenge (report)"),
     ("ECG_Anaesthesia_Monitoring_Report.pdf", "ECG anaesthesia monitoring (report)"),
     ("ALIA_Delivery_MQTT_Report.pdf", "ALIA Delivery robots, MQTT and UI (report)"),
@@ -24,9 +25,10 @@ def clean(text: str) -> str:
     for pat in REDACT:
         text = re.sub(pat, "", text, flags=re.I)
     # stop at the bibliography
-    m = re.search(r"\n\s*(References|Bibliography|Literatur(verzeichnis)?)\s*\n", text)
-    if m and m.start() > len(text) * 0.4:
-        text = text[: m.start()]
+    # (the last heading, because a table of contents lists it near the top too)
+    ends = [m for m in re.finditer(r"\n\s*(References|Bibliography|Literatur(verzeichnis)?)\s*\n", text) if m.start() > len(text) * 0.4]
+    if ends:
+        text = text[: ends[-1].start()]
     text = text.replace("\f", "\n")
     text = re.sub(r"-\n(\w)", r"\1", text)            # re-join hyphenated words
     lines = [l.strip() for l in text.split("\n")]
