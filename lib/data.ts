@@ -26,11 +26,12 @@ export const profile = {
 
 export const about = {
   intro: [
-    "I'm a master's student in Artificial Intelligence at OTH Amberg-Weiden, in the Industrie 4.0 Informatik programme. My focus is machine learning, LLM security, robotics and signal processing, and I like taking a problem all the way from data and models to a finished web interface.",
-    "My study projects range from defending RAG systems against backdoors to autonomous robot navigation and indoor localisation. Alongside my studies I work as a freelance full-stack developer, building web applications for clients with React, Node.js and MySQL.",
+    "I'm a master's student in Artificial Intelligence at OTH Amberg-Weiden, in the Industrie 4.0 Informatik programme. My focus is machine learning, NLP, LLM security, robotics and signal processing, and I like taking a problem all the way from data and models to a finished web interface.",
+    "My study projects range from defending RAG systems against backdoors and rule-based extraction of maths from scientific papers to autonomous robot navigation and indoor localisation. Alongside my studies I work as a freelance full-stack developer, building web applications for clients with React, Node.js and MySQL.",
   ],
   focus: [
     "LLM security and RAG",
+    "NLP and information extraction",
     "Machine learning and computer vision",
     "Robotics and sensor fusion",
     "Full-stack web development",
@@ -112,6 +113,20 @@ export const research: Research[] = [
       { label: "Read the report", href: "/RFC_RAG_Backdoor_Detection_Report.pdf" },
       { label: "GitHub", href: "https://github.com/SarathA9" },
     ],
+  },
+  {
+    title: "Linking Equations and Their Text: A Rule-Based Dataset for LLM Math Understanding",
+    venue: "Natural Language Processing, exam project",
+    date: "12/2026",
+    result: "778 equations linked",
+    summary:
+      "A deterministic pipeline, with no LLM in the extraction, that links equations from 50 arXiv papers to the text that explains them: name, context and symbol meanings, each with an audit trail.",
+    highlights: [
+      "Hand-checked precision: LaTeX 100%, names 86%, meanings 90%",
+      "In a RAG test, the LLM answered all 8 grounded questions correctly",
+    ],
+    tags: ["Python", "Rule-based NLP", "LaTeXML", "BM25", "TF-IDF", "scikit-learn"],
+    links: [{ label: "Read the report", href: "/NLP_Equation_Text_Dataset_Report.pdf" }],
   },
   {
     title: "Autonomous Maze Navigation with the Husarion RosBot",
@@ -251,6 +266,7 @@ export const skills: SkillGroup[] = [
   { name: "Languages", items: ["Python", "JavaScript", "Java", "C#", "C", "SQL", "R"] },
   { name: "AI and ML", items: ["PyTorch", "TensorFlow", "TensorFlow.js", "scikit-learn", "XGBoost", "YOLOv8", "OpenCV"] },
   { name: "LLMs and security", items: ["LLaMA-3", "QLoRA", "Fine-tuning", "RAG", "FAISS", "Sentence-Transformers", "Backdoor and data-poisoning defense"] },
+  { name: "NLP and retrieval", items: ["Rule-based information extraction", "BM25", "TF-IDF", "LaTeXML", "RAG evaluation"] },
   { name: "Robotics and signals", items: ["Webots", "Particle filters", "Occupancy grids", "A*", "Sensor fusion (IMU, lidar, BLE)", "SciPy"] },
   { name: "Frontend", items: ["React", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap", "MUI", "Three.js"] },
   { name: "Backend", items: ["Node.js", "Express", "Flask", "ASP.NET", "Java Servlets", "MVC", "JWT", "Stripe"] },
